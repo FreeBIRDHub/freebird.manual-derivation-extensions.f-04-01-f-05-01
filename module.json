@@ -1,0 +1,45 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "generated_python",
+      "output_file": "resources/derivation_files/manually_generated/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+      "row_selector": "the corrected short-position accounting classification, 33 and 23",
+      "semantic_type": "derivation_file",
+      "sha256": "7ebd85b290bb7ec3e49bf0a7c20b2d50774821bd34c0498b6d42ab93a70dc1af",
+      "source_file": "resources/derivation_files/manually_generated/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py"
+    }
+  ],
+  "copied_from": {
+    "artefact": "resources/derivation_files/manually_generated/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+    "module_id": "freebird.manual-derivation-extensions.finrep",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivation-extensions.finrep",
+    "version": "v1.0.0"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.manual-derivations.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.manual-derivations.shared": "v1.3.0"
+  },
+  "description": "The corrected short-position accounting classification, for the F 04.01 and F 05.01 ECB report root.",
+  "module_id": "freebird.manual-derivation-extensions.f-04-01-f-05-01",
+  "module_type": "advanced_processing",
+  "notes": [
+    "Carries one derivation of freebird.manual-derivation-extensions.finrep unchanged: the replacement for the release's R_DER_SHRT_PSTN_ACCNTNG_CLSSFCTN, which both derivation configs disable because it gives a short position the asset classifications 2 and 3 where FINREP's cells select the liability ones 23 and 33.",
+    "The source module's logical_transformation_rule.csv and routine.csv are deliberately omitted: they are FINREP-wide and their routines name cells of F_01_01, F_01_02, F_08_01, F_13_03_1 and F_20_01, which this two-report root does not contain. The generated code therefore matches finrep-all; the SMCubes metadata does not record the replacement rule.",
+    "v1.2.1 (2026-12-23): the copyright and EPL-2.0 licence header comment is removed from 1 Python file; the code is unchanged. The repository is licensed under the Apache License 2.0 (LICENSE)."
+  ],
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivation-extensions.f-04-01-f-05-01"
+  }
+}
